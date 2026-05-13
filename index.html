@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Structure Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>📊 Data Structure Visualizer</h1>
+        <p>
+          Interactive visualization of Array, Stack, Queue, and Linked List
+          operations
+        </p>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="array">Array</button>
+        <button class="tab-btn" data-tab="stack">Stack</button>
+        <button class="tab-btn" data-tab="queue">Queue</button>
+        <button class="tab-btn" data-tab="linkedlist">Linked List</button>
+      </nav>
+
+      <!-- Array Tab -->
+      <div id="array" class="tab-content active">
+        <div class="controls">
+          <input
+            type="number"
+            id="arrayInput"
+            placeholder="Enter value"
+            min="-100"
+            max="100"
+          />
+          <input
+            type="number"
+            id="arrayIndex"
+            placeholder="Index (optional)"
+            min="0"
+          />
+          <button onclick="arrayInsert()">Insert</button>
+          <button onclick="arrayDelete()">Delete</button>
+          <button onclick="arraySearch()">Search</button>
+          <button onclick="arrayClear()">Clear</button>
+        </div>
+        <div class="visualization">
+          <div id="arrayVis" class="array-container"></div>
+        </div>
+        <div class="info">
+          <p>Operations: Insert, Delete, Search, Clear</p>
+          <p id="arrayInfo"></p>
+        </div>
+      </div>
+
+      <!-- Stack Tab -->
+      <div id="stack" class="tab-content">
+        <div class="controls">
+          <input
+            type="number"
+            id="stackInput"
+            placeholder="Enter value"
+            min="-100"
+            max="100"
+          />
+          <button onclick="stackPush()">Push</button>
+          <button onclick="stackPop()">Pop</button>
+          <button onclick="stackPeek()">Peek</button>
+          <button onclick="stackClear()">Clear</button>
+        </div>
+        <div class="visualization">
+          <div id="stackVis" class="stack-container"></div>
+        </div>
+        <div class="info">
+          <p>LIFO (Last In First Out)</p>
+          <p id="stackInfo"></p>
+        </div>
+      </div>
+
+      <!-- Queue Tab -->
+      <div id="queue" class="tab-content">
+        <div class="controls">
+          <input
+            type="number"
+            id="queueInput"
+            placeholder="Enter value"
+            min="-100"
+            max="100"
+          />
+          <button onclick="queueEnqueue()">Enqueue</button>
+          <button onclick="queueDequeue()">Dequeue</button>
+          <button onclick="queuePeek()">Peek</button>
+          <button onclick="queueClear()">Clear</button>
+        </div>
+        <div class="visualization">
+          <div id="queueVis" class="queue-container"></div>
+        </div>
+        <div class="info">
+          <p>FIFO (First In First Out)</p>
+          <p id="queueInfo"></p>
+        </div>
+      </div>
+
+      <!-- Linked List Tab -->
+      <div id="linkedlist" class="tab-content">
+        <div class="controls">
+          <input
+            type="number"
+            id="llInput"
+            placeholder="Enter value"
+            min="-100"
+            max="100"
+          />
+          <input
+            type="number"
+            id="llIndex"
+            placeholder="Position (optional)"
+            min="0"
+          />
+          <button onclick="llInsert()">Insert</button>
+          <button onclick="llDelete()">Delete</button>
+          <button onclick="llSearch()">Search</button>
+          <button onclick="llReverse()">Reverse</button>
+          <button onclick="llClear()">Clear</button>
+        </div>
+        <div class="visualization">
+          <div id="llVis" class="linkedlist-container"></div>
+        </div>
+        <div class="info">
+          <p>Operations: Insert, Delete, Search, Reverse, Clear</p>
+          <p id="llInfo"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
